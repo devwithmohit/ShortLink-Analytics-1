@@ -1,0 +1,6 @@
+{
+  "name": "ShortLink Analytics",
+  "description": "A comprehensive and robust URL shortening platform with dynamic routing, deep visitor analytics, user authentication, and developer API key access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
